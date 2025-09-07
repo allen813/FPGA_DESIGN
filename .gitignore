@@ -1,0 +1,66 @@
+# === FPGA 專案常見大檔 / 暫存檔 ===
+
+# ISim / Vivado 模擬檔案
+*.wdb
+*.wcfg
+*.log
+*.jou
+*.str
+*.pb
+*.dmp
+
+# ISE / Vivado 中介檔
+*.ncd
+*.ngc
+*.ngd
+*.ngr
+*.bgn
+*.mrp
+*.pcf
+*.srp
+*.syr
+*.rpt
+*.xrpt
+*.xmsgs
+*.cmd_log
+*.lso
+*.xst
+*.map
+*.par
+*.twr
+*.twx
+*.ptwx
+*.ut
+
+# Bitstream / FPGA 燒錄檔
+*.bit
+*.bin
+*.mcs
+
+# 模擬 / 測試產生檔
+*.exe
+*.dll
+*.vcd
+*.prj
+*.dat
+*.db
+*.sdb
+*.ini
+
+# Xilinx PlanAhead / Vivado 資料夾
+.planAhead*
+.xlnx_auto_0_xdb/
+.xst/
+.ngo/
+.isim/
+.sim/
+.cache/
+.hw/
+.ip_user_files/
+.webtalk/
+
+# 使用者暫存檔 / 備份檔
+*~
+*.bak
+*.tmp
+*.swp
