@@ -65,3 +65,8 @@
 *.tmp
 *.swp
 *.wdb\n*.wcfg\n*.bit\n*.exe\n*.log\n
+*.wdb
+*.wcfg
+*.bit
+*.exe
+*.log
