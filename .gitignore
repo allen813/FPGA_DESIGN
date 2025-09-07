@@ -64,3 +64,4 @@
 *.bak
 *.tmp
 *.swp
+*.wdb\n*.wcfg\n*.bit\n*.exe\n*.log\n
