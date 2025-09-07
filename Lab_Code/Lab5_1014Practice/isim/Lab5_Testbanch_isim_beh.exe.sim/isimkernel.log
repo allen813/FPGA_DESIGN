@@ -1,0 +1,29 @@
+Command line:
+   Lab5_Testbanch_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  50181
+
+Mon Oct 14 11:56:35 2024
+
+
+ Elaboration Time: 0.03125 sec
+
+ Current Memory Usage: 5628.63 Meg
+
+ Total Signals          : 43
+ Total Nets             : 27
+ Total Signal Drivers   : 19
+ Total Blocks           : 7
+ Total Primitive Blocks : 5
+ Total Processes        : 32
+ Total Traceable Variables  : 32
+ Total Scalar Nets and Variables : 121
+Total Line Count : 63
+
+ Total Simulation Time: 0.125 sec
+
+ Current Memory Usage: 4842.2 Meg
+
+Mon Oct 14 12:02:46 2024
+

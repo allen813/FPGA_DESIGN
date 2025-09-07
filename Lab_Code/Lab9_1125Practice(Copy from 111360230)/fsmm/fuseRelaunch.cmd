@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "unisims_ver" -lib "unimacro_ver" -lib "xilinxcorelib_ver" -lib "secureip" -o "C:/FPGA/fsmm/fsmm_tb_isim_beh.exe" -prj "C:/FPGA/fsmm/fsmm_tb_beh.prj" "work.fsmm_tb" "work.glbl" 

@@ -1,0 +1,42 @@
+xst -intstyle ise -ifn "C:/111360212/Lab8_1118Practice/Lab8_verilog.xst" -ofn "C:/111360212/Lab8_1118Practice/Lab8_verilog.syr" 
+xst -intstyle ise -ifn "C:/111360212/Lab8_1118Practice/Lab8_verilog.xst" -ofn "C:/111360212/Lab8_1118Practice/Lab8_verilog.syr" 
+xst -intstyle ise -ifn "C:/111360212/Lab8_1118Practice/Lab8_verilog.xst" -ofn "C:/111360212/Lab8_1118Practice/Lab8_verilog.syr" 
+xst -intstyle ise -ifn "C:/111360212/Lab8_1118Practice/Lab8_verilog.xst" -ofn "C:/111360212/Lab8_1118Practice/Lab8_verilog.syr" 
+xst -intstyle ise -ifn "C:/111360212/Lab8_1118Practice/Lab8_verilog.xst" -ofn "C:/111360212/Lab8_1118Practice/Lab8_verilog.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc Lab8_verilog.ucf -p xc6slx16-csg324-3 Lab8_verilog.ngc Lab8_verilog.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Lab8_verilog_map.ncd Lab8_verilog.ngd Lab8_verilog.pcf 
+xst -intstyle ise -ifn "C:/111360212/Lab8_1118Practice/Lab8_verilog.xst" -ofn "C:/111360212/Lab8_1118Practice/Lab8_verilog.syr" 
+xst -intstyle ise -ifn "C:/111360212/Lab8_1118Practice/Lab8_verilog.xst" -ofn "C:/111360212/Lab8_1118Practice/Lab8_verilog.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc Lab8_verilog.ucf -p xc6slx16-csg324-3 Lab8_verilog.ngc Lab8_verilog.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Lab8_verilog_map.ncd Lab8_verilog.ngd Lab8_verilog.pcf 
+xst -intstyle ise -ifn "C:/111360212/Lab8_1118Practice/Lab8_verilog.xst" -ofn "C:/111360212/Lab8_1118Practice/Lab8_verilog.syr" 
+xst -intstyle ise -ifn "C:/111360212/Lab8_1118Practice/Lab8_verilog.xst" -ofn "C:/111360212/Lab8_1118Practice/Lab8_verilog.syr" 
+xst -intstyle ise -ifn "C:/111360212/Lab8_1118Practice/Lab8_verilog.xst" -ofn "C:/111360212/Lab8_1118Practice/Lab8_verilog.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc Lab8_verilog.ucf -p xc6slx16-csg324-3 Lab8_verilog.ngc Lab8_verilog.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Lab8_verilog_map.ncd Lab8_verilog.ngd Lab8_verilog.pcf 
+xst -intstyle ise -ifn "C:/111360212/Lab8_1118Practice/Lab8_verilog.xst" -ofn "C:/111360212/Lab8_1118Practice/Lab8_verilog.syr" 
+xst -intstyle ise -ifn "C:/111360212/Lab8_1118Practice/Lab8_verilog.xst" -ofn "C:/111360212/Lab8_1118Practice/Lab8_verilog.syr" 
+xst -intstyle ise -ifn "C:/111360212/Lab8_1118Practice/Lab8_verilog.xst" -ofn "C:/111360212/Lab8_1118Practice/Lab8_verilog.syr" 
+xst -intstyle ise -ifn "C:/111360212/Lab8_1118Practice/Lab8_verilog.xst" -ofn "C:/111360212/Lab8_1118Practice/Lab8_verilog.syr" 
+xst -intstyle ise -ifn "C:/111360212/Lab8_1118Practice/Lab8_verilog.xst" -ofn "C:/111360212/Lab8_1118Practice/Lab8_verilog.syr" 
+xst -intstyle ise -ifn "C:/111360212/Lab8_1118Practice/Lab8_verilog.xst" -ofn "C:/111360212/Lab8_1118Practice/Lab8_verilog.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc Lab8_verilog.ucf -p xc6slx16-csg324-3 Lab8_verilog.ngc Lab8_verilog.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Lab8_verilog_map.ncd Lab8_verilog.ngd Lab8_verilog.pcf 
+xst -intstyle ise -ifn "C:/111360212/Lab8_1118Practice/Lab8_verilog.xst" -ofn "C:/111360212/Lab8_1118Practice/Lab8_verilog.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc Lab8_verilog.ucf -p xc6slx16-csg324-3 Lab8_verilog.ngc Lab8_verilog.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Lab8_verilog_map.ncd Lab8_verilog.ngd Lab8_verilog.pcf 
+par -w -intstyle ise -ol high -mt off Lab8_verilog_map.ncd Lab8_verilog.ncd Lab8_verilog.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Lab8_verilog.twx Lab8_verilog.ncd -o Lab8_verilog.twr Lab8_verilog.pcf -ucf Lab8_verilog.ucf 
+bitgen -intstyle ise -f Lab8_verilog.ut Lab8_verilog.ncd 
+xst -intstyle ise -ifn "C:/111360212/Lab8_1118Practice/Lab8_verilog.xst" -ofn "C:/111360212/Lab8_1118Practice/Lab8_verilog.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc Lab8_verilog.ucf -p xc6slx16-csg324-3 Lab8_verilog.ngc Lab8_verilog.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Lab8_verilog_map.ncd Lab8_verilog.ngd Lab8_verilog.pcf 
+par -w -intstyle ise -ol high -mt off Lab8_verilog_map.ncd Lab8_verilog.ncd Lab8_verilog.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Lab8_verilog.twx Lab8_verilog.ncd -o Lab8_verilog.twr Lab8_verilog.pcf -ucf Lab8_verilog.ucf 
+bitgen -intstyle ise -f Lab8_verilog.ut Lab8_verilog.ncd 
+xst -intstyle ise -ifn "C:/111360212/Lab8_1118Practice/Lab8_verilog.xst" -ofn "C:/111360212/Lab8_1118Practice/Lab8_verilog.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc Lab8_verilog.ucf -p xc6slx16-csg324-3 Lab8_verilog.ngc Lab8_verilog.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Lab8_verilog_map.ncd Lab8_verilog.ngd Lab8_verilog.pcf 
+par -w -intstyle ise -ol high -mt off Lab8_verilog_map.ncd Lab8_verilog.ncd Lab8_verilog.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Lab8_verilog.twx Lab8_verilog.ncd -o Lab8_verilog.twr Lab8_verilog.pcf -ucf Lab8_verilog.ucf 
+bitgen -intstyle ise -f Lab8_verilog.ut Lab8_verilog.ncd 

@@ -1,0 +1,8 @@
+INTSTYLE=ise
+INFILE=C:\FPGA\fsmm\fsmm.ncd
+OUTFILE=C:\FPGA\fsmm\fsmm.bit
+FAMILY=Spartan6
+PART=xc6slx16-3csg324
+WORKINGDIR=C:\FPGA\fsmm
+LICENSE=WebPack
+USER_INFO=212209677_0_0_330

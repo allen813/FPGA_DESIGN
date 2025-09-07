@@ -1,0 +1,88 @@
+xst -intstyle ise -ifn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.xst" -ofn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.syr" 
+xst -intstyle ise -ifn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.xst" -ofn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc6slx16-csg324-3 Lab10_verilog.ngc Lab10_verilog.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Lab10_verilog_map.ncd Lab10_verilog.ngd Lab10_verilog.pcf 
+par -w -intstyle ise -ol high -mt off Lab10_verilog_map.ncd Lab10_verilog.ncd Lab10_verilog.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Lab10_verilog.twx Lab10_verilog.ncd -o Lab10_verilog.twr Lab10_verilog.pcf 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc6slx16-csg324-3 Lab10_verilog.ngc Lab10_verilog.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Lab10_verilog_map.ncd Lab10_verilog.ngd Lab10_verilog.pcf 
+par -w -intstyle ise -ol high -mt off Lab10_verilog_map.ncd Lab10_verilog.ncd Lab10_verilog.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Lab10_verilog.twx Lab10_verilog.ncd -o Lab10_verilog.twr Lab10_verilog.pcf 
+bitgen -intstyle ise -f Lab10_verilog.ut Lab10_verilog.ncd 
+xst -intstyle ise -ifn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.xst" -ofn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc Lab10_PinDef.ucf -p xc6slx16-csg324-3 Lab10_verilog.ngc Lab10_verilog.ngd  
+xst -intstyle ise -ifn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.xst" -ofn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.syr" 
+xst -intstyle ise -ifn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.xst" -ofn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc Lab10_PinDef.ucf -p xc6slx16-csg324-3 Lab10_verilog.ngc Lab10_verilog.ngd  
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc Lab10_PinDef.ucf -p xc6slx16-csg324-3 Lab10_verilog.ngc Lab10_verilog.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Lab10_verilog_map.ncd Lab10_verilog.ngd Lab10_verilog.pcf 
+par -w -intstyle ise -ol high -mt off Lab10_verilog_map.ncd Lab10_verilog.ncd Lab10_verilog.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Lab10_verilog.twx Lab10_verilog.ncd -o Lab10_verilog.twr Lab10_verilog.pcf -ucf Lab10_PinDef.ucf 
+bitgen -intstyle ise -f Lab10_verilog.ut Lab10_verilog.ncd 
+xst -intstyle ise -ifn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.xst" -ofn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc Lab10_PinDef.ucf -p xc6slx16-csg324-3 Lab10_verilog.ngc Lab10_verilog.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Lab10_verilog_map.ncd Lab10_verilog.ngd Lab10_verilog.pcf 
+par -w -intstyle ise -ol high -mt off Lab10_verilog_map.ncd Lab10_verilog.ncd Lab10_verilog.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Lab10_verilog.twx Lab10_verilog.ncd -o Lab10_verilog.twr Lab10_verilog.pcf -ucf Lab10_PinDef.ucf 
+bitgen -intstyle ise -f Lab10_verilog.ut Lab10_verilog.ncd 
+xst -intstyle ise -ifn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.xst" -ofn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc Lab10_PinDef.ucf -p xc6slx16-csg324-3 Lab10_verilog.ngc Lab10_verilog.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Lab10_verilog_map.ncd Lab10_verilog.ngd Lab10_verilog.pcf 
+par -w -intstyle ise -ol high -mt off Lab10_verilog_map.ncd Lab10_verilog.ncd Lab10_verilog.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Lab10_verilog.twx Lab10_verilog.ncd -o Lab10_verilog.twr Lab10_verilog.pcf -ucf Lab10_PinDef.ucf 
+bitgen -intstyle ise -f Lab10_verilog.ut Lab10_verilog.ncd 
+xst -intstyle ise -ifn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.xst" -ofn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc Lab10_PinDef.ucf -p xc6slx16-csg324-3 Lab10_verilog.ngc Lab10_verilog.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Lab10_verilog_map.ncd Lab10_verilog.ngd Lab10_verilog.pcf 
+par -w -intstyle ise -ol high -mt off Lab10_verilog_map.ncd Lab10_verilog.ncd Lab10_verilog.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Lab10_verilog.twx Lab10_verilog.ncd -o Lab10_verilog.twr Lab10_verilog.pcf -ucf Lab10_PinDef.ucf 
+bitgen -intstyle ise -f Lab10_verilog.ut Lab10_verilog.ncd 
+xst -intstyle ise -ifn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.xst" -ofn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc Lab10_PinDef.ucf -p xc6slx16-csg324-3 Lab10_verilog.ngc Lab10_verilog.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Lab10_verilog_map.ncd Lab10_verilog.ngd Lab10_verilog.pcf 
+par -w -intstyle ise -ol high -mt off Lab10_verilog_map.ncd Lab10_verilog.ncd Lab10_verilog.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Lab10_verilog.twx Lab10_verilog.ncd -o Lab10_verilog.twr Lab10_verilog.pcf -ucf Lab10_PinDef.ucf 
+bitgen -intstyle ise -f Lab10_verilog.ut Lab10_verilog.ncd 
+xst -intstyle ise -ifn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.xst" -ofn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.syr" 
+xst -intstyle ise -ifn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.xst" -ofn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc Lab10_PinDef.ucf -p xc6slx16-csg324-3 Lab10_verilog.ngc Lab10_verilog.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Lab10_verilog_map.ncd Lab10_verilog.ngd Lab10_verilog.pcf 
+par -w -intstyle ise -ol high -mt off Lab10_verilog_map.ncd Lab10_verilog.ncd Lab10_verilog.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Lab10_verilog.twx Lab10_verilog.ncd -o Lab10_verilog.twr Lab10_verilog.pcf -ucf Lab10_PinDef.ucf 
+bitgen -intstyle ise -f Lab10_verilog.ut Lab10_verilog.ncd 
+xst -intstyle ise -ifn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.xst" -ofn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc Lab10_PinDef.ucf -p xc6slx16-csg324-3 Lab10_verilog.ngc Lab10_verilog.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Lab10_verilog_map.ncd Lab10_verilog.ngd Lab10_verilog.pcf 
+par -w -intstyle ise -ol high -mt off Lab10_verilog_map.ncd Lab10_verilog.ncd Lab10_verilog.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Lab10_verilog.twx Lab10_verilog.ncd -o Lab10_verilog.twr Lab10_verilog.pcf -ucf Lab10_PinDef.ucf 
+bitgen -intstyle ise -f Lab10_verilog.ut Lab10_verilog.ncd 
+xst -intstyle ise -ifn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.xst" -ofn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc Lab10_PinDef.ucf -p xc6slx16-csg324-3 Lab10_verilog.ngc Lab10_verilog.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Lab10_verilog_map.ncd Lab10_verilog.ngd Lab10_verilog.pcf 
+par -w -intstyle ise -ol high -mt off Lab10_verilog_map.ncd Lab10_verilog.ncd Lab10_verilog.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Lab10_verilog.twx Lab10_verilog.ncd -o Lab10_verilog.twr Lab10_verilog.pcf -ucf Lab10_PinDef.ucf 
+bitgen -intstyle ise -f Lab10_verilog.ut Lab10_verilog.ncd 
+xst -intstyle ise -ifn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.xst" -ofn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc Lab10_PinDef.ucf -p xc6slx16-csg324-3 Lab10_verilog.ngc Lab10_verilog.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Lab10_verilog_map.ncd Lab10_verilog.ngd Lab10_verilog.pcf 
+par -w -intstyle ise -ol high -mt off Lab10_verilog_map.ncd Lab10_verilog.ncd Lab10_verilog.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Lab10_verilog.twx Lab10_verilog.ncd -o Lab10_verilog.twr Lab10_verilog.pcf -ucf Lab10_PinDef.ucf 
+bitgen -intstyle ise -f Lab10_verilog.ut Lab10_verilog.ncd 
+xst -intstyle ise -ifn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.xst" -ofn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc Lab10_PinDef.ucf -p xc6slx16-csg324-3 Lab10_verilog.ngc Lab10_verilog.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Lab10_verilog_map.ncd Lab10_verilog.ngd Lab10_verilog.pcf 
+par -w -intstyle ise -ol high -mt off Lab10_verilog_map.ncd Lab10_verilog.ncd Lab10_verilog.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Lab10_verilog.twx Lab10_verilog.ncd -o Lab10_verilog.twr Lab10_verilog.pcf -ucf Lab10_PinDef.ucf 
+bitgen -intstyle ise -f Lab10_verilog.ut Lab10_verilog.ncd 
+xst -intstyle ise -ifn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.xst" -ofn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc Lab10_PinDef.ucf -p xc6slx16-csg324-3 Lab10_verilog.ngc Lab10_verilog.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Lab10_verilog_map.ncd Lab10_verilog.ngd Lab10_verilog.pcf 
+par -w -intstyle ise -ol high -mt off Lab10_verilog_map.ncd Lab10_verilog.ncd Lab10_verilog.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Lab10_verilog.twx Lab10_verilog.ncd -o Lab10_verilog.twr Lab10_verilog.pcf -ucf Lab10_PinDef.ucf 
+bitgen -intstyle ise -f Lab10_verilog.ut Lab10_verilog.ncd 
+xst -intstyle ise -ifn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.xst" -ofn "C:/111360212/FPGA/Lab10_1202Practice/Lab10_verilog.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc Lab10_PinDef.ucf -p xc6slx16-csg324-3 Lab10_verilog.ngc Lab10_verilog.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Lab10_verilog_map.ncd Lab10_verilog.ngd Lab10_verilog.pcf 
+par -w -intstyle ise -ol high -mt off Lab10_verilog_map.ncd Lab10_verilog.ncd Lab10_verilog.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Lab10_verilog.twx Lab10_verilog.ncd -o Lab10_verilog.twr Lab10_verilog.pcf -ucf Lab10_PinDef.ucf 
+bitgen -intstyle ise -f Lab10_verilog.ut Lab10_verilog.ncd 

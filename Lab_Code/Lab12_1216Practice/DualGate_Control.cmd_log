@@ -1,0 +1,6 @@
+xst -intstyle ise -ifn "C:/111360212/FPGA/Lab12_1216Practice/DualGate_Control.xst" -ofn "C:/111360212/FPGA/Lab12_1216Practice/DualGate_Control.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc Lab12_PinDef.ucf -p xc6slx16-csg324-3 DualGate_Control.ngc DualGate_Control.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o DualGate_Control_map.ncd DualGate_Control.ngd DualGate_Control.pcf 
+par -w -intstyle ise -ol high -mt off DualGate_Control_map.ncd DualGate_Control.ncd DualGate_Control.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml DualGate_Control.twx DualGate_Control.ncd -o DualGate_Control.twr DualGate_Control.pcf -ucf Lab12_PinDef.ucf 
+bitgen -intstyle ise -f DualGate_Control.ut DualGate_Control.ncd 

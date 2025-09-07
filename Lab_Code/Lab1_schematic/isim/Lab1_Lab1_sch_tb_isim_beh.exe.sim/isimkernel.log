@@ -1,0 +1,36 @@
+Command line:
+   Lab1_Lab1_sch_tb_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  50136
+
+Mon Sep 16 11:02:13 2024
+
+
+ Elaboration Time: 0.046875 sec
+
+ Current Memory Usage: 5629.4 Meg
+
+ Total Signals          : 68
+ Total Nets             : 49
+ Total Signal Drivers   : 16
+ Total Blocks           : 12
+ Total Primitive Blocks : 10
+ Total Processes        : 20
+ Total Traceable Variables  : 34
+ Total Scalar Nets and Variables : 615
+Total Line Count : 28
+Total Line Count : 28
+Total Line Count : 28
+Total Line Count : 28
+Total Line Count : 28
+Total Line Count : 28
+Total Line Count : 28
+Total Line Count : 28
+
+ Total Simulation Time: 17.6094 sec
+
+ Current Memory Usage: 4685.68 Meg
+
+Mon Sep 16 11:16:10 2024
+

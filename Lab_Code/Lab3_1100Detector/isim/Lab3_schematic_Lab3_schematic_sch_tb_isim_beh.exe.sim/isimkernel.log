@@ -1,0 +1,28 @@
+Command line:
+   Lab3_schematic_Lab3_schematic_sch_tb_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  53733
+
+Thu Oct 03 16:44:13 2024
+
+
+ Elaboration Time: 0.421875 sec
+
+ Current Memory Usage: 5811.14 Meg
+
+ Total Signals          : 49
+ Total Nets             : 23
+ Total Signal Drivers   : 15
+ Total Blocks           : 10
+ Total Primitive Blocks : 8
+ Total Processes        : 21
+ Total Traceable Variables  : 25
+ Total Scalar Nets and Variables : 110
+
+ Total Simulation Time: 1.85938 sec
+
+ Current Memory Usage: 5496.57 Meg
+
+Thu Oct 03 16:52:06 2024
+

@@ -1,0 +1,29 @@
+Command line:
+   tb_max_pooling_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  55054
+
+Mon Oct 28 11:14:15 2024
+
+
+ Elaboration Time: 0.046875 sec
+
+ Current Memory Usage: 5628.72 Meg
+
+ Total Signals          : 15
+ Total Nets             : 173
+ Total Signal Drivers   : 7
+ Total Blocks           : 4
+ Total Primitive Blocks : 2
+ Total Processes        : 10
+ Total Traceable Variables  : 25
+ Total Scalar Nets and Variables : 453
+Total Line Count : 31
+
+ Total Simulation Time: 0.046875 sec
+
+ Current Memory Usage: 5628.72 Meg
+
+Mon Oct 28 11:15:03 2024
+

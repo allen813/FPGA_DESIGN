@@ -1,0 +1,20 @@
+xst -intstyle ise -ifn "C:/111360212/FPGA/Lab12_1216Practice/Lab12_verilog.xst" -ofn "C:/111360212/FPGA/Lab12_1216Practice/Lab12_verilog.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc6slx16-csg324-3 Lab12_verilog.ngc Lab12_verilog.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Lab12_verilog_map.ncd Lab12_verilog.ngd Lab12_verilog.pcf 
+par -w -intstyle ise -ol high -mt off Lab12_verilog_map.ncd Lab12_verilog.ncd Lab12_verilog.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Lab12_verilog.twx Lab12_verilog.ncd -o Lab12_verilog.twr Lab12_verilog.pcf 
+bitgen -intstyle ise -f Lab12_verilog.ut Lab12_verilog.ncd 
+xst -intstyle ise -ifn "C:/111360212/FPGA/Lab12_1216Practice/Lab12_verilog.xst" -ofn "C:/111360212/FPGA/Lab12_1216Practice/Lab12_verilog.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc Lab12_PinDef.ucf -p xc6slx16-csg324-3 Lab12_verilog.ngc Lab12_verilog.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Lab12_verilog_map.ncd Lab12_verilog.ngd Lab12_verilog.pcf 
+par -w -intstyle ise -ol high -mt off Lab12_verilog_map.ncd Lab12_verilog.ncd Lab12_verilog.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Lab12_verilog.twx Lab12_verilog.ncd -o Lab12_verilog.twr Lab12_verilog.pcf -ucf Lab12_PinDef.ucf 
+bitgen -intstyle ise -f Lab12_verilog.ut Lab12_verilog.ncd 
+xst -intstyle ise -ifn "C:/111360212/FPGA/Lab12_1216Practice/Lab12_verilog.xst" -ofn "C:/111360212/FPGA/Lab12_1216Practice/Lab12_verilog.syr" 
+xst -intstyle ise -ifn "C:/111360212/FPGA/Lab12_1216Practice/Lab12_verilog.xst" -ofn "C:/111360212/FPGA/Lab12_1216Practice/Lab12_verilog.syr" 
+xst -intstyle ise -ifn "C:/111360212/FPGA/Lab12_1216Practice/Lab12_verilog.xst" -ofn "C:/111360212/FPGA/Lab12_1216Practice/Lab12_verilog.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc Lab12_PinDef.ucf -p xc6slx16-csg324-3 Lab12_verilog.ngc Lab12_verilog.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Lab12_verilog_map.ncd Lab12_verilog.ngd Lab12_verilog.pcf 
+par -w -intstyle ise -ol high -mt off Lab12_verilog_map.ncd Lab12_verilog.ncd Lab12_verilog.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Lab12_verilog.twx Lab12_verilog.ncd -o Lab12_verilog.twr Lab12_verilog.pcf -ucf Lab12_PinDef.ucf 
+bitgen -intstyle ise -f Lab12_verilog.ut Lab12_verilog.ncd 

@@ -1,0 +1,15 @@
+##RESET
+
+##PB
+NET "sensor1" LOC = "P4"; ## 2 on SW6 pushbutton
+NET "sensor2" LOC = "F6"; ## 2 on SW4 pushbutton
+NET "reset" LOC = "E4"; ## 2 on SW5 pushbutton
+##LED
+NET "LED[0]" LOC = "E13"; ## 2 on DS11 LED
+NET "LED[1]" LOC = "C14"; ## 2 on DS12 LED
+NET "LED[2]" LOC = "C4"; ## 2 on DS13 LED
+NET "LED[3]" LOC = "A4"; ## 2 on DS14 LED
+##DIP SW
+
+##OSC
+NET "clk" LOC = "V10"; ## 5 on X2 USER OSC Socket

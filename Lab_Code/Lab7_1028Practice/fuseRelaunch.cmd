@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "unisims_ver" -lib "unimacro_ver" -lib "xilinxcorelib_ver" -lib "secureip" -o "C:/111360212/Lab7_1028Practice/tb_max_pooling_isim_beh.exe" -prj "C:/111360212/Lab7_1028Practice/tb_max_pooling_beh.prj" "work.tb_max_pooling" "work.glbl" 

@@ -1,0 +1,29 @@
+Command line:
+   sort_tb_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  50562
+
+Mon Oct 21 11:25:22 2024
+
+
+ Elaboration Time: 0.046875 sec
+
+ Current Memory Usage: 5629.27 Meg
+
+ Total Signals          : 25
+ Total Nets             : 95
+ Total Signal Drivers   : 17
+ Total Blocks           : 3
+ Total Primitive Blocks : 2
+ Total Processes        : 21
+ Total Traceable Variables  : 34
+ Total Scalar Nets and Variables : 369
+Total Line Count : 56
+
+ Total Simulation Time: 0.328125 sec
+
+ Current Memory Usage: 4842.84 Meg
+
+Mon Oct 21 11:35:40 2024
+

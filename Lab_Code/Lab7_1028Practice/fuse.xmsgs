@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- IMPORTANT: This is an internal file that has been generated
+     by the Xilinx ISE software.  Any direct editing or
+     changes made to this file may result in unpredictable
+     behavior or data corruption.  It is strongly advised that
+     users do not edit the contents of this file. -->
+<messages>
+<msg type="error" file="HDLCompiler" num="50" delta="unknown" >"C:/111360212/Lab7_1028Practice/Lab7_TestVerilog.v" Line 14: <arg fmt="%s" index="1">matrix_out</arg> is not a memory
+</msg>
+
+<msg type="error" file="HDLCompiler" num="50" delta="unknown" >"C:/111360212/Lab7_1028Practice/Lab7_TestVerilog.v" Line 15: <arg fmt="%s" index="1">matrix_out</arg> is not a memory
+</msg>
+
+<msg type="error" file="HDLCompiler" num="50" delta="unknown" >"C:/111360212/Lab7_1028Practice/Lab7_TestVerilog.v" Line 16: <arg fmt="%s" index="1">matrix_out</arg> is not a memory
+</msg>
+
+<msg type="error" file="HDLCompiler" num="50" delta="unknown" >"C:/111360212/Lab7_1028Practice/Lab7_TestVerilog.v" Line 17: <arg fmt="%s" index="1">matrix_out</arg> is not a memory
+</msg>
+
+<msg type="error" file="HDLCompiler" num="598" delta="unknown" >"C:/111360212/Lab7_1028Practice/Lab7_TestVerilog.v" Line 1: Module &lt;<arg fmt="%s" index="1">Lab7_TestVerilog</arg>&gt; ignored due to previous errors.
+</msg>
+
+</messages>
+

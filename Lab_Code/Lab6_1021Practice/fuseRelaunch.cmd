@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "unisims_ver" -lib "unimacro_ver" -lib "xilinxcorelib_ver" -lib "secureip" -o "C:/111360212/Lab6_1021Practice/sort_tb_isim_beh.exe" -prj "C:/111360212/Lab6_1021Practice/sort_tb_beh.prj" "work.sort_tb" "work.glbl" 

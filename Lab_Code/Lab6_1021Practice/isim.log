@@ -1,0 +1,20 @@
+ISim log file
+Running: C:\111360212\Lab6_1021Practice\sort_tb_isim_beh.exe -intstyle ise -gui -tclbatch isim.cmd -wdb C:/111360212/Lab6_1021Practice/sort_tb_isim_beh.wdb 
+ISim P.20131013 (signature 0x7708f090)
+WARNING: A WEBPACK license was found.
+WARNING: Please use Xilinx License Configuration Manager to check out a full ISim license.
+WARNING: ISim will run in Lite mode. Please refer to the ISim documentation for more information on the differences between the Lite and the Full version.
+This is a Lite version of ISim.
+Time resolution is 1 ps
+# onerror resume
+# wave add /
+# run 1000 ns
+Simulator is doing circuit initialization process.
+Finished circuit initialization process.
+Sorted Output:
+data_out0 = 01
+data_out1 = 08
+data_out2 = 10
+data_out3 = 13
+data_out4 = 45
+Stopped at time : 110 ns : File "C:/111360212/Lab6_1021Practice/Lab6_testbanch.v" Line 83

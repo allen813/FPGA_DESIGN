@@ -1,0 +1,40 @@
+Command line:
+   SerAdder_SerAdder_sch_tb_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  63654
+
+Mon Sep 23 11:06:59 2024
+
+
+ Elaboration Time: 0.0625 sec
+
+ Current Memory Usage: 5628.8 Meg
+
+ Total Signals          : 172
+ Total Nets             : 76
+ Total Signal Drivers   : 43
+ Total Blocks           : 34
+ Total Primitive Blocks : 28
+ Total Processes        : 46
+ Total Traceable Variables  : 40
+ Total Scalar Nets and Variables : 648
+Total Line Count : 59
+Total Line Count : 59
+Total Line Count : 59
+Total Line Count : 59
+Total Line Count : 59
+Total Line Count : 59
+Total Line Count : 59
+Total Line Count : 59
+Total Line Count : 59
+Total Line Count : 59
+Total Line Count : 59
+Total Line Count : 59
+
+ Total Simulation Time: 57.2031 sec
+
+ Current Memory Usage: 4685.08 Meg
+
+Mon Sep 23 11:22:21 2024
+

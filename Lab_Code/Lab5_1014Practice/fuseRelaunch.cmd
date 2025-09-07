@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "unisims_ver" -lib "unimacro_ver" -lib "xilinxcorelib_ver" -lib "secureip" -o "C:/111360212/Lab5_1014Practice/Lab5_Testbanch_isim_beh.exe" -prj "C:/111360212/Lab5_1014Practice/Lab5_Testbanch_beh.prj" "work.Lab5_Testbanch" "work.glbl" 

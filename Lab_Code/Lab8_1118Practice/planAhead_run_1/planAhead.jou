@@ -1,0 +1,11 @@
+#-----------------------------------------------------------
+# PlanAhead v14.7 (64-bit)
+# Build 321239 by xbuild on Fri Sep 27 19:29:51 MDT 2013
+# Start of session at: Mon Nov 18 11:09:38 2024
+# Process ID: 5600
+# Log file: C:/111360212/Lab8_1118Practice/planAhead_run_1/planAhead.log
+# Journal file: C:/111360212/Lab8_1118Practice/planAhead_run_1/planAhead.jou
+#-----------------------------------------------------------
+start_gui
+source C:/111360212/Lab8_1118Practice/pa.fromHdl.tcl
+update_compile_order -fileset sim_1

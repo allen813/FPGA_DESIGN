@@ -1,0 +1,7 @@
+NET "PB0" LOC = P4;
+NET "PB1" LOC = F6;
+
+NET "state[0]" LOC = E13;
+NET "state[1]" LOC = C14;
+
+NET "CLK" LOC = V10;

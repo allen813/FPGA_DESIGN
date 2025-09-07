@@ -1,0 +1,29 @@
+Command line:
+   Lab5_verilog_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  50133
+
+Mon Oct 14 11:05:23 2024
+
+
+ Elaboration Time: 0.046875 sec
+
+ Current Memory Usage: 5628.63 Meg
+
+ Total Signals          : 39
+ Total Nets             : 27
+ Total Signal Drivers   : 13
+ Total Blocks           : 6
+ Total Primitive Blocks : 5
+ Total Processes        : 18
+ Total Traceable Variables  : 26
+ Total Scalar Nets and Variables : 115
+Total Line Count : 46
+
+ Total Simulation Time: 0.046875 sec
+
+ Current Memory Usage: 4842.2 Meg
+
+Mon Oct 14 11:08:35 2024
+

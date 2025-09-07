@@ -1,0 +1,20 @@
+##RESET
+NET "CPU_RESET" LOC = "N4"; ## 2 on SW9 pushbutton
+NET "FPGA_PROG_B" LOC = "V2"; ## 1 on SW3 pushbutton
+##PB
+NET "GPIO_BUTTON0" LOC = "P4"; ## 2 on SW6 pushbutton
+NET "GPIO_BUTTON1" LOC = "F6"; ## 2 on SW4 pushbutton
+NET "GPIO_BUTTON2" LOC = "E4"; ## 2 on SW5 pushbutton
+NET "GPIO_BUTTON3" LOC = "F5"; ## 2 on SW7 pushbutton
+##LED
+NET "GPIO_LED_0" LOC = "E13"; ## 2 on DS11 LED
+NET "GPIO_LED_1" LOC = "C14"; ## 2 on DS12 LED
+NET "GPIO_LED_2" LOC = "C4"; ## 2 on DS13 LED
+NET "GPIO_LED_3" LOC = "A4"; ## 2 on DS14 LED
+##DIP SW
+NET "GPIO_SWITCH_0" LOC = "D14"; ## 1 on SW8 DIP Sw
+NET "GPIO_SWITCH_1" LOC = "E12"; ## 2 on SW8 DIP Sw
+NET "GPIO_SWITCH_2" LOC = "F12"; ## 3 on SW8 DIP Sw
+NET "GPIO_SWITCH_3" LOC = "V13"; ## 4 on SW8 DIP Sw
+##OSC
+NET "USER_CLOCK" LOC = "V10"; ## 5 on X2 USER OSC Socket

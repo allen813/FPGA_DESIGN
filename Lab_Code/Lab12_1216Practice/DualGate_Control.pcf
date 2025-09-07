@@ -1,0 +1,15 @@
+//! **************************************************************************
+// Written by: Map P.20131013 on Mon Dec 16 10:41:06 2024
+//! **************************************************************************
+
+SCHEMATIC START;
+COMP "clk" LOCATE = SITE "V10" LEVEL 1;
+COMP "LED<0>" LOCATE = SITE "E13" LEVEL 1;
+COMP "LED<1>" LOCATE = SITE "C14" LEVEL 1;
+COMP "LED<2>" LOCATE = SITE "C4" LEVEL 1;
+COMP "LED<3>" LOCATE = SITE "A4" LEVEL 1;
+COMP "sensor1" LOCATE = SITE "P4" LEVEL 1;
+COMP "sensor2" LOCATE = SITE "F6" LEVEL 1;
+COMP "reset" LOCATE = SITE "E4" LEVEL 1;
+SCHEMATIC END;
+

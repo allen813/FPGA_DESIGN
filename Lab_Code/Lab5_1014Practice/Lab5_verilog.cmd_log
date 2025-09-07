@@ -1,0 +1,6 @@
+xst -intstyle ise -ifn "C:/111360212/Lab5_1014Practice/Lab5_verilog.xst" -ofn "C:/111360212/Lab5_1014Practice/Lab5_verilog.syr" 
+xst -intstyle ise -ifn "C:/111360212/Lab5_1014Practice/Lab5_verilog.xst" -ofn "C:/111360212/Lab5_1014Practice/Lab5_verilog.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc7a100t-csg324-3 Lab5_verilog.ngc Lab5_verilog.ngd  
+map -intstyle ise -p xc7a100t-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -mt off -ir off -pr off -lc off -power off -o Lab5_verilog_map.ncd Lab5_verilog.ngd Lab5_verilog.pcf 
+par -w -intstyle ise -ol high -mt off Lab5_verilog_map.ncd Lab5_verilog.ncd Lab5_verilog.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Lab5_verilog.twx Lab5_verilog.ncd -o Lab5_verilog.twr Lab5_verilog.pcf 

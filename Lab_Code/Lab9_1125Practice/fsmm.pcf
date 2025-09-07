@@ -1,0 +1,12 @@
+//! **************************************************************************
+// Written by: Map P.20131013 on Mon Nov 25 12:03:08 2024
+//! **************************************************************************
+
+SCHEMATIC START;
+COMP "state<0>" LOCATE = SITE "E13" LEVEL 1;
+COMP "state<1>" LOCATE = SITE "C14" LEVEL 1;
+COMP "CLK" LOCATE = SITE "V10" LEVEL 1;
+COMP "PB0" LOCATE = SITE "P4" LEVEL 1;
+COMP "PB1" LOCATE = SITE "F6" LEVEL 1;
+SCHEMATIC END;
+

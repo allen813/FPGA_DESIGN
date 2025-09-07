@@ -1,0 +1,21 @@
+ISim log file
+Running: C:\FPGA\fsmm\fsmm_tb_isim_beh.exe -intstyle ise -gui -tclbatch isim.cmd -wdb C:/FPGA/fsmm/fsmm_tb_isim_beh.wdb 
+ISim P.20131013 (signature 0x7708f090)
+WARNING: A WEBPACK license was found.
+WARNING: Please use Xilinx License Configuration Manager to check out a full ISim license.
+WARNING: ISim will run in Lite mode. Please refer to the ISim documentation for more information on the differences between the Lite and the Full version.
+This is a Lite version of ISim.
+Time resolution is 1 ps
+# onerror resume
+# wave add /
+# run 1000 ns
+Simulator is doing circuit initialization process.
+Finished circuit initialization process.
+Time: 0 | State: 00 | x: 0
+Time: 20000 | State: 00 | x: 1
+Time: 30000 | State: 00 | x: 0
+Time: 40000 | State: 00 | x: 1
+Time: 60000 | State: 00 | x: 0
+Stopped at time : 110 ns :  in File "C:/FPGA/fsmm/fsmm_tb.v" Line 64 
+# run all
+Stopped at time : 71472535 ns : File "C:/FPGA/fsmm/fsmm_tb.v" Line 44

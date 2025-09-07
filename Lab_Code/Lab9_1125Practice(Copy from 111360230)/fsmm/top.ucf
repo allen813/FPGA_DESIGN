@@ -1,0 +1,5 @@
+NET "clk" LOC = V10;
+NET "reset" LOC = P4;
+NET "x" LOC = F6;
+NET "state[0]" LOC = E13;
+NET "state[1]" LOC = C14;

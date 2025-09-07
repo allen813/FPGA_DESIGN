@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "unisims_ver" -lib "unimacro_ver" -lib "xilinxcorelib_ver" -lib "secureip" -o "C:/111360212/1131_FPGA_334028/Lab2_FullAdder/SerAdder_SerAdder_sch_tb_isim_beh.exe" -prj "C:/111360212/1131_FPGA_334028/Lab2_FullAdder/SerAdder_SerAdder_sch_tb_beh.prj" "work.SerAdder_SerAdder_sch_tb" "work.glbl" 

@@ -1,0 +1,95 @@
+ISim log file
+Running: C:\111360212\1131_FPGA_334028\Lab2_FullAdder\SerAdder_SerAdder_sch_tb_isim_beh.exe -intstyle ise -gui -tclbatch isim.cmd -wdb C:/111360212/1131_FPGA_334028/Lab2_FullAdder/SerAdder_SerAdder_sch_tb_isim_beh.wdb 
+ISim P.20131013 (signature 0x7708f090)
+WARNING: A WEBPACK license was found.
+WARNING: Please use Xilinx License Configuration Manager to check out a full ISim license.
+WARNING: ISim will run in Lite mode. Please refer to the ISim documentation for more information on the differences between the Lite and the Full version.
+This is a Lite version of ISim.
+Time resolution is 1 ps
+# onerror resume
+# wave add /
+# run 1000 ns
+Simulator is doing circuit initialization process.
+Finished circuit initialization process.
+# run all
+Stopped at time : 82671400 ns : File "C:/111360212/1131_FPGA_334028/Lab2_FullAdder/SerAdder_TB.v" Line 60
+# run all
+Stopped at time : 209405200 ns : File "C:/111360212/1131_FPGA_334028/Lab2_FullAdder/SerAdder_TB.v" Line 60
+# restart
+# run all
+Simulator is doing circuit initialization process.
+Finished circuit initialization process.
+Stopped at time : 168221800 ns : File "C:/111360212/1131_FPGA_334028/Lab2_FullAdder/SerAdder_TB.v" Line 60
+# restart
+# run all
+Simulator is doing circuit initialization process.
+Finished circuit initialization process.
+Stopped at time : 757093 us : File "C:/111360212/1131_FPGA_334028/Lab2_FullAdder/SerAdder_TB.v" Line 60
+# restart
+# run all
+Simulator is doing circuit initialization process.
+Finished circuit initialization process.
+Stopped at time : 100 ns : File "C:/111360212/1131_FPGA_334028/Lab2_FullAdder/SerAdder_TB.v" Line 61
+# run all
+Stopped at time : 200 ns : File "C:/111360212/1131_FPGA_334028/Lab2_FullAdder/SerAdder_TB.v" Line 61
+# run all
+Stopped at time : 300 ns : File "C:/111360212/1131_FPGA_334028/Lab2_FullAdder/SerAdder_TB.v" Line 61
+# run all
+Stopped at time : 73886700 ns : File "C:/111360212/1131_FPGA_334028/Lab2_FullAdder/SerAdder_TB.v" Line 60
+# restart
+# run all
+Simulator is doing circuit initialization process.
+Finished circuit initialization process.
+Stopped at time : 100 ns : File "C:/111360212/1131_FPGA_334028/Lab2_FullAdder/SerAdder_TB.v" Line 61
+# run all
+Stopped at time : 200 ns : File "C:/111360212/1131_FPGA_334028/Lab2_FullAdder/SerAdder_TB.v" Line 61
+# run all
+Stopped at time : 300 ns : File "C:/111360212/1131_FPGA_334028/Lab2_FullAdder/SerAdder_TB.v" Line 61
+# run all
+Stopped at time : 400 ns : File "C:/111360212/1131_FPGA_334028/Lab2_FullAdder/SerAdder_TB.v" Line 61
+# run all
+Stopped at time : 500 ns : File "C:/111360212/1131_FPGA_334028/Lab2_FullAdder/SerAdder_TB.v" Line 61
+# run all
+Stopped at time : 600 ns : File "C:/111360212/1131_FPGA_334028/Lab2_FullAdder/SerAdder_TB.v" Line 61
+# run all
+Stopped at time : 700 ns : File "C:/111360212/1131_FPGA_334028/Lab2_FullAdder/SerAdder_TB.v" Line 61
+# run all
+Stopped at time : 800 ns : File "C:/111360212/1131_FPGA_334028/Lab2_FullAdder/SerAdder_TB.v" Line 61
+# run all
+Stopped at time : 900 ns : File "C:/111360212/1131_FPGA_334028/Lab2_FullAdder/SerAdder_TB.v" Line 61
+# run all
+Stopped at time : 1 us : File "C:/111360212/1131_FPGA_334028/Lab2_FullAdder/SerAdder_TB.v" Line 61
+# run all
+Stopped at time : 1100 ns : File "C:/111360212/1131_FPGA_334028/Lab2_FullAdder/SerAdder_TB.v" Line 61
+# restart
+# run all
+Simulator is doing circuit initialization process.
+Finished circuit initialization process.
+Stopped at time : 185415800 ns : File "C:/111360212/1131_FPGA_334028/Lab2_FullAdder/SerAdder_TB.v" Line 60
+# restart
+# run all
+Simulator is doing circuit initialization process.
+Finished circuit initialization process.
+Stopped at time : 67325500 ns : File "C:/111360212/1131_FPGA_334028/Lab2_FullAdder/SerAdder_TB.v" Line 64
+# restart
+# run all
+Simulator is doing circuit initialization process.
+Finished circuit initialization process.
+Stopped at time : 82303500 ns : File "C:/111360212/1131_FPGA_334028/Lab2_FullAdder/SerAdder_TB.v" Line 60
+# restart
+# run 1.00us
+Simulator is doing circuit initialization process.
+Finished circuit initialization process.
+# run 1.00us
+# restart
+# run 1.00us
+Simulator is doing circuit initialization process.
+Finished circuit initialization process.
+# restart
+# run 1.00us
+Simulator is doing circuit initialization process.
+Finished circuit initialization process.
+# restart
+# run 1.00us
+Simulator is doing circuit initialization process.
+Finished circuit initialization process.

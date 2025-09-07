@@ -1,0 +1,14 @@
+//! **************************************************************************
+// Written by: Map P.20131013 on Mon Nov 18 11:42:11 2024
+//! **************************************************************************
+
+SCHEMATIC START;
+COMP "LED1" LOCATE = SITE "C14" LEVEL 1;
+COMP "LED2" LOCATE = SITE "C4" LEVEL 1;
+COMP "PB0" LOCATE = SITE "P4" LEVEL 1;
+COMP "LED0" LOCATE = SITE "E13" LEVEL 1;
+COMP "PB1" LOCATE = SITE "F6" LEVEL 1;
+COMP "PB2" LOCATE = SITE "E4" LEVEL 1;
+COMP "PB3" LOCATE = SITE "F5" LEVEL 1;
+SCHEMATIC END;
+
